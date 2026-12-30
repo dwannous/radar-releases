@@ -1,0 +1,4 @@
+version=1.3
+size=2664768
+file=Radar-1.3.xtapp
+new=Radar can now fetch its own updates: Settings, Check for updates.
